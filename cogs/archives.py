@@ -21,6 +21,8 @@ class Archives(commands.Cog):
         self.bot = bot
         self.mydb = utils.tohrudb.get_db()
         self.UPLOADS_FOLDER = os.getenv('UPLOADS_FOLDER')
+        self.SOUNDFONT = os.getenv('SOUNDFONT')
+
 
     # Commands involving the archives system.
     archives = discord.SlashCommandGroup(
